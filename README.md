@@ -1,4 +1,54 @@
-# psico-app
+# psico-app — Clinic & Therapist Reservation REST API
+
+Backend RESTful service built with **Java 11+** and **Spring Boot 2.6** to manage clinic appointments, therapist schedules, patient records, and user access control. Designed with a clean layered architecture, stateless **JWT authentication**, and **Role-Based Access Control (RBAC)**.
+
+## Tech Stack
+
+- **Language & Framework:** Java 11+, Spring Boot 2.6, Spring Web
+- **Security & Auth:** Spring Security, Stateless JWT
+- **Persistence:** Spring Data JPA, MySQL
+- **Mapping & Tooling:** MapStruct, Lombok, Maven / Gradle
+
+## Architecture & Key Features
+
+- **Layered Architecture (`domain`, `persistence`, `web`):** Separates business logic, JPA entity/repository persistence, and REST controllers using DTOs mapped via MapStruct.
+- **20+ RESTful Endpoints:** Supports CRUD and scheduling workflows for users, therapists, patients, and reservations.
+- **Stateless JWT Security:** Token-based authentication protecting private endpoints without server-side session state.
+- **Role-Based Access Control (RBAC):** Enforces permissions across four distinct roles: `ADMIN`, `TERAPEUTA`, `PACIENTE`, and `USUARIO`.
+
+## Related Repositories
+
+- **Database Schema & SQL Scripts:** [psico-app-db](https://github.com/OssCrv/psico-app-db)
+- **Frontend Application:** [psico-app-front](https://github.com/OssCrv/psico-app-front)
+
+## Getting Started (Local Setup)
+
+1. **Clone the repository:**
+
+```bash
+git clone [https://github.com/OssCrv/psico-app.git](https://github.com/OssCrv/psico-app.git)
+cd psico-app
+```
+
+2. **Set up the MySQL database:**
+Run the schema scripts from [psico-app-db](https://github.com/OssCrv/psico-app-db) in your local MySQL instance.
+
+3. **Configure environment / `application.properties`:**
+Update your database URL, username, password, and JWT secret key in `src/main/resources/application.properties` (or via environment variables).
+
+4. **Run the application:**
+
+```bash
+./mvnw spring-boot:run
+```
+
+*(Or run `mvn spring-boot:run` if using a global Maven installation.)*
+
+## Author
+
+**Ossman Carvajal** — [LinkedIn](https://linkedin.com/in/carvajalossman) · `carvajalossman@gmail.com`
+
+##Español
 
 ## Descripción
 psico-app es un backend construido con Spring Boot que explora la creación de un sistema de reservas para psicólogos, con gestión de edificios, consultorios, terapeutas y turnos.【F:pom.xml†L16-L18】
