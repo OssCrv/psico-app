@@ -48,7 +48,7 @@ Update your database URL, username, password, and JWT secret key in `src/main/re
 
 **Ossman Carvajal** — [LinkedIn](https://linkedin.com/in/carvajalossman) · `carvajalossman@gmail.com`
 
-##Español
+## Español
 
 ## Descripción
 psico-app es un backend construido con Spring Boot que explora la creación de un sistema de reservas para psicólogos, con gestión de edificios, consultorios, terapeutas y turnos.【F:pom.xml†L16-L18】
