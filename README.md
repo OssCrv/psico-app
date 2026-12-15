@@ -131,8 +131,8 @@ Los cuerpos JSON siguientes reflejan los atributos de la base de datos y DTOs in
   {
     "id": 1,
     "ownersName": "Ricardo Escobar",
-    "buildingsAddress": "Cl. 49b #64b - 96 int 202, Medellín, Antioquia",
-    "buildingsName": "El Psicotaller"
+    "buildingsAddress": "Calle Falsa 123 # 45-67, Medellín, Antioquia",
+    "buildingsName": "La Psico-app"
   }
   ```
   - Para crear un registro nuevo vía `POST`, omite el campo `id` (se genera automáticamente). Los demás campos se corresponden con las columnas `owners_name`, `buildings_address` y `buildings_name` en la tabla `buildings`. 
